@@ -1,0 +1,26 @@
+name: Avisos
+on:
+  schedule:
+    - cron: "10 13 * * 1-5"   # 7:10 am Monterrey (L-V)
+    - cron: "37 15 * * 0,6"   # 9:37 am Monterrey (fin de semana)
+    - cron: "20 19 * * *"     # 1:20 pm Monterrey
+    - cron: "33 0 * * 1"      # domingo 6:33 pm Monterrey (resumen)
+    - cron: "17 3 * * *"      # 9:17 pm Monterrey
+  workflow_dispatch:
+    inputs:
+      tipo: { description: "manana, sapo, noche o semana", required: false }
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm install --no-save web-push@3.6.7
+      - run: node avisos/notificar.mjs
+        env:
+          GIST_ID: ${{ secrets.GIST_ID }}
+          VAPID_PUBLIC: ${{ secrets.VAPID_PUBLIC }}
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
+          TIPO_FORZADO: ${{ github.event.inputs.tipo }}

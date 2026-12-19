@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plan 2027</title>
+<meta name="description" content="Mi plan 2027: lo de hoy, la semana, la ruta y mis rachas.">
+<meta name="theme-color" content="#58cc02">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=1.0.0">
+</head>
+<body>
+<div class="app">
+  <nav class="nav" aria-label="Secciones">
+    <div class="logo">plan 2027</div>
+    <button data-ir="hoy"><span class="ic" aria-hidden="true">🏠</span>Hoy</button>
+    <button data-ir="semana"><span class="ic" aria-hidden="true">🗓️</span>Semana</button>
+    <button data-ir="ruta"><span class="ic" aria-hidden="true">🗺️</span>Ruta</button>
+    <button data-ir="progreso"><span class="ic" aria-hidden="true">📈</span>Progreso</button>
+    <button data-ir="mas"><span class="ic" aria-hidden="true">⚙️</span>Más</button>
+  </nav>
+  <main class="main"><div class="card vacio"><div class="e">🌱</div><b>Cargando tu plan…</b></div></main>
+  <aside class="side" aria-label="Resumen"></aside>
+</div>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="app.js?v=1.0.0"></script>
+</body>
+</html>
