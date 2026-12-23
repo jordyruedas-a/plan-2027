@@ -4,6 +4,25 @@ App web (PWA) del plan 2027: lo de hoy, semana, ruta, rachas y avisos suaves.
 Se regenera `plan.json` con `python exportar_web.py` (carpeta padre). Progreso en un gist secreto; avisos con GitHub Actions + Web Push.
 
 <!-- instalador -->
+
+<!-- demo -->
+## Así se ve
+
+<p align="center"><img src="docs/media/demo.gif" alt="Recorrido por las cinco pestañas" width="300"></p>
+
+La app se usa en el celular (también se puede instalar como PWA). Cinco pestañas:
+
+| Hoy | Semana | Ruta | Progreso | Más |
+|---|---|---|---|---|
+| <img src="docs/media/01-hoy.png" width="180" alt="Hoy"> | <img src="docs/media/02-semana.png" width="180" alt="Semana"> | <img src="docs/media/03-ruta.png" width="180" alt="Ruta"> | <img src="docs/media/04-progreso.png" width="180" alt="Progreso"> | <img src="docs/media/05-mas.png" width="180" alt="Más"> |
+
+- **Hoy:** las tareas del día; marca cada una al terminarla.
+- **Semana:** las tareas de los siete días y el avance de la semana.
+- **Ruta:** el camino de todo el año, semana por semana.
+- **Progreso:** racha, gemas y avance total.
+- **Más:** ajustes y avisos.
+<!-- /demo -->
+
 ## Instalación en una PC nueva (sin Claude ni nada previo)
 
 1. Descarga el repositorio (`Code` → `Download ZIP`, descomprime) o clónalo con `git clone`.
